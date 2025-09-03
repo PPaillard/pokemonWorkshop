@@ -1,0 +1,12 @@
+@if(loading) {
+    <div>Données en cours de chargement...</div>
+} @else {
+    <ul>
+    @for (pokemon of pokemons; track pokemon.id) {
+        <li>{{pokemon.name}}</li>
+    }
+    @empty {
+        <li>Aucun pokemon</li>
+    }
+    </ul>
+}
